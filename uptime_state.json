@@ -17,38 +17,38 @@
         "name": "ALG034-South Coast Maritime Group",
         "url": "https:\/\/southcoastmaritimegroup.com\/",
         "status": "up",
-        "last_checked": 1796155061,
+        "last_checked": 1796227056,
         "last_down_at": null
     },
     "9880b3e03a872841ed332b8e70da17aa": {
         "name": "ALG037-KWB Marine",
         "url": "https:\/\/kwbmarine.com\/",
         "status": "up",
-        "last_checked": 1796155062,
+        "last_checked": 1796227056,
         "last_down_at": null
     },
     "cba2e897002f9135f085557aee6a6f41": {
         "name": "ALG038-Serentti Enterprise",
         "url": "https:\/\/serenttienterprises.com\/",
         "status": "up",
-        "last_checked": 1796155063,
+        "last_checked": 1796227057,
         "last_down_at": null
     },
     "cfabe670d4019abca4110f9baf27295d": {
         "name": "ALG040-Acushnet Offshore System",
         "url": "https:\/\/acushnetoffshore.com\/",
         "status": "up",
-        "last_checked": 1796155063,
+        "last_checked": 1796227058,
         "last_down_at": null
     },
     "__meta": {
-        "last_daily_report": "2026-12-01"
+        "last_daily_report": "2026-12-02"
     },
     "6fea03335f0bf2ebce2120dce14b3899": {
         "name": "ALG041-All Stars Barbershop",
         "url": "https:\/\/allstarsbarber.shop\/",
         "status": "up",
-        "last_checked": 1796155064,
+        "last_checked": 1796227059,
         "last_down_at": null
     }
 }
